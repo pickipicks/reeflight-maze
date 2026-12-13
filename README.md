@@ -1,12 +1,14 @@
 # ReefLight Maze
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff6b9d)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/pickipicks/reeflight-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/pickipicks/reeflight-maze/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Node](https://img.shields.io/badge/Node-22%2B-339933)
 ![No build step](https://img.shields.io/badge/build-none-brightgreen)
 
 A bright underwater-crystal maze game, built for the make.fun bounty
-**“Make the best maze game”** (`best-maze-game-20261212-1200`).
+**“Make the best maze game”** — [https://make.fun/bounty/best-maze-game-20261212-1200](https://make.fun/bounty/best-maze-game-20261212-1200).
 
 Swim a glowing diver through three hand-tuned mazes. Collect every crystal
 to unlock the labelled EXIT gate — the gate stays locked until the last
